@@ -1,2 +1,9 @@
 <Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HabitGrids.App/HabitGrids.App.csproj" />
+    <Project Path="src/HabitGrids.Core/HabitGrids.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HabitGrids.Core.Tests/HabitGrids.Core.Tests.csproj" />
+  </Folder>
 </Solution>
